@@ -1,0 +1,6 @@
+@SeminaireService_HostAddress = http://localhost:5197
+
+GET {{SeminaireService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
